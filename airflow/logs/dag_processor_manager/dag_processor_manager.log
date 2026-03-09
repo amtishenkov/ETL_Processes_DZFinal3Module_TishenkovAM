@@ -1,0 +1,46 @@
+[2026-03-09T20:55:32.553+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-03-09T20:55:32.554+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-03-09T20:55:32.556+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-03-09T20:55:32.558+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-03-09T20:55:32.584+0000] {manager.py:740} INFO - There are 1 files in /opt/airflow/dags
+[2026-03-09T20:55:32.726+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                      PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/from_mongo_to_postgres.py     47  0.04s             0           0
+================================================================================
+[2026-03-09T20:56:02.967+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/from_mongo_to_postgres.py                           1           0  1.08s           2026-03-09T20:55:33
+================================================================================
+[2026-03-09T20:56:33.169+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/from_mongo_to_postgres.py                           1           0  0.41s           2026-03-09T20:56:04
+================================================================================
+[2026-03-09T20:57:03.194+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/from_mongo_to_postgres.py                           1           0  0.39s           2026-03-09T20:56:34
+================================================================================
+[2026-03-09T20:57:33.364+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/from_mongo_to_postgres.py                           1           0  0.45s           2026-03-09T20:57:05
+================================================================================
+[2026-03-09T20:57:54.178+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15

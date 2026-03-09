@@ -1,0 +1,39 @@
+[2026-03-09T20:55:32.723+0000] {processor.py:161} INFO - Started process (PID=47) to work on /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:55:32.724+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/from_mongo_to_postgres.py for tasks to queue
+[2026-03-09T20:55:32.726+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:55:32.726+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:55:33.582+0000] {processor.py:840} INFO - DAG(s) 'from_mongo_to_postgres' retrieved from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:55:33.711+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:55:33.711+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:from_mongo_to_postgres
+[2026-03-09T20:55:33.721+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:55:33.721+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:from_mongo_to_postgres
+[2026-03-09T20:55:33.727+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:55:33.727+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:from_mongo_to_postgres
+[2026-03-09T20:55:33.728+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:55:33.728+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-09T20:55:33.736+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:55:33.736+0000] {dag.py:3111} INFO - Creating ORM DAG for from_mongo_to_postgres
+[2026-03-09T20:55:33.737+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:55:33.736+0000] {dag.py:3947} INFO - Setting next_dagrun for from_mongo_to_postgres to None, run_after=None
+[2026-03-09T20:55:33.758+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/from_mongo_to_postgres.py took 1.040 seconds
+[2026-03-09T20:56:04.004+0000] {processor.py:161} INFO - Started process (PID=49) to work on /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:56:04.004+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/from_mongo_to_postgres.py for tasks to queue
+[2026-03-09T20:56:04.006+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:56:04.006+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:56:04.342+0000] {processor.py:840} INFO - DAG(s) 'from_mongo_to_postgres' retrieved from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:56:04.360+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:56:04.360+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-09T20:56:04.369+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:56:04.368+0000] {dag.py:3947} INFO - Setting next_dagrun for from_mongo_to_postgres to None, run_after=None
+[2026-03-09T20:56:04.387+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/from_mongo_to_postgres.py took 0.387 seconds
+[2026-03-09T20:56:34.608+0000] {processor.py:161} INFO - Started process (PID=51) to work on /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:56:34.609+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/from_mongo_to_postgres.py for tasks to queue
+[2026-03-09T20:56:34.611+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:56:34.610+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:56:34.935+0000] {processor.py:840} INFO - DAG(s) 'from_mongo_to_postgres' retrieved from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:56:34.952+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:56:34.952+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-09T20:56:34.960+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:56:34.959+0000] {dag.py:3947} INFO - Setting next_dagrun for from_mongo_to_postgres to None, run_after=None
+[2026-03-09T20:56:34.973+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/from_mongo_to_postgres.py took 0.369 seconds
+[2026-03-09T20:57:05.258+0000] {processor.py:161} INFO - Started process (PID=54) to work on /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:57:05.259+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/from_mongo_to_postgres.py for tasks to queue
+[2026-03-09T20:57:05.261+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:57:05.261+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:57:05.617+0000] {processor.py:840} INFO - DAG(s) 'from_mongo_to_postgres' retrieved from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:57:05.635+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:57:05.635+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-09T20:57:05.645+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:57:05.645+0000] {dag.py:3947} INFO - Setting next_dagrun for from_mongo_to_postgres to None, run_after=None
+[2026-03-09T20:57:05.670+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/from_mongo_to_postgres.py took 0.416 seconds
+[2026-03-09T20:57:35.837+0000] {processor.py:161} INFO - Started process (PID=243) to work on /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:57:35.838+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/from_mongo_to_postgres.py for tasks to queue
+[2026-03-09T20:57:35.840+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:57:35.839+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:57:36.160+0000] {processor.py:840} INFO - DAG(s) 'from_mongo_to_postgres' retrieved from /opt/airflow/dags/from_mongo_to_postgres.py
+[2026-03-09T20:57:36.301+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:57:36.301+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-09T20:57:36.310+0000] {logging_mixin.py:188} INFO - [2026-03-09T20:57:36.310+0000] {dag.py:3947} INFO - Setting next_dagrun for from_mongo_to_postgres to None, run_after=None
+[2026-03-09T20:57:36.323+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/from_mongo_to_postgres.py took 0.491 seconds
